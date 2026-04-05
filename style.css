@@ -1,0 +1,142 @@
+/* Reset and basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.calculator-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.input-section {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.date-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.date-input:focus {
+    border-color: orange;
+}
+
+.calc-button {
+    width: 100%;
+    padding: 15px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.calc-button:hover {
+    background: #ff8c00;
+}
+
+.calc-button:active {
+    transform: scale(0.98);
+}
+
+.result-section {
+    margin-top: 30px;
+}
+
+.result-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.result-item {
+    flex: 1;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #eee;
+}
+
+.result-item h2 {
+    color: orange;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.result-item p {
+    color: #666;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .calculator-box {
+        padding: 25px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .result-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .result-item h2 {
+        font-size: 28px;
+    }
+}
